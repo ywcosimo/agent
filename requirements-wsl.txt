@@ -1,0 +1,22 @@
+# WSL/Linux runtime dependencies for the agent examples.
+# The Windows-only package pywin32 is intentionally excluded.
+hello-agents==0.2.8
+python-dotenv==1.2.2
+openai==1.109.1
+# Installed separately with --no-deps to mirror the existing Windows environment.
+# See the setup notes in the assistant response before changing this.
+# langchain-openai==1.2.1
+langgraph==1.1.10
+tavily-python==0.7.23
+gradio==6.15.0
+qdrant-client==1.18.0
+neo4j==6.2.0
+markitdown[pdf]==0.1.5
+pdfplumber==0.11.9
+pypdf==6.11.0
+pypdfium2==5.8.0
+# Optional: spaCy 3.8.x currently does not publish wheels for Python 3.14.
+# Use Python 3.12/3.13 if your semantic-memory workflow requires spaCy.
+# spacy==3.8.14
+# Optional Chinese spaCy model. Install it later when GitHub release-assets is reachable:
+# /home/youw9/.venvs/agent/bin/python -m pip install "zh_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/zh_core_web_sm-3.8.0/zh_core_web_sm-3.8.0-py3-none-any.whl"

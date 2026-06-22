@@ -1,0 +1,40 @@
+# Secrets and local environment files must stay out of git.
+.env
+.env.*
+!.env.example
+
+# Python bytecode, caches, and local virtual environments are generated locally.
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+agent/
+
+# Runtime data created by memory, RAG, note, and demo workflows.
+memory_data/
+knowledge_base/
+*_kb/
+*_notes/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local editor and assistant state should not be part of source history.
+.vscode/
+.workbuddy/
+.gradio/
+.agents/
+.codex/
+
+# Codex safety backups created before patching WSL files.
+*.bak_codex_*
+
+# Generic logs and temporary outputs.
+*.log
+*.tmp
+.DS_Store
